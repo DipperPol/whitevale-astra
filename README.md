@@ -1,5 +1,7 @@
 <img src="assets/cover.png" width="100%" alt="Astra 6.3 in Motion — Blender and Higgsfield GPU. A white-haired traveller crosses a meadow beneath a bridge in the clouds.">
 
+**[Full installation guide · Mac & Windows →](INSTALL.md)** &nbsp; · &nbsp; [Copy the prompt](#try-it-with-your-own-idea) &nbsp; · &nbsp; [See Whitevale](#how-i-used-it-in-whitevale)
+
 **Turn your own Blender shot into a moving breakdown.** Start with a grey model, reveal the mesh, bring in the materials, then let the light change the scene. The camera and subject keep moving through all four stages.
 
 <img src="assets/workflow.png" width="100%" alt="GPT-6.3 Astra in T3 Code plans the shot and writes Blender Python. Blender handles the scene and animation. A Higgsfield GPU runs Cycles. FFmpeg combines frames and sound.">
